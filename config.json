@@ -1,0 +1,11 @@
+{
+  "features": {
+    "checkpoint": "weights/resnet18.pt",
+    "nodes": ["relu", "layer1", "layer2", "layer3"],
+    "backbones": ["inception_v3", "alexnet", "vgg16", "resnet101"],
+    "mean": [0.4914, 0.4822, 0.4465],
+    "std": [0.2470, 0.2435, 0.2616]
+  },
+  "model": {"width": 32, "heads": 4, "head_dim": 50, "scales": [1, 2, 4]},
+  "training": {"seed": 42, "batch_size": 128, "micro_batch": 8, "epochs": 50, "lr": 0.001}
+}
